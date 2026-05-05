@@ -1,0 +1,21 @@
+rerun_bridge:
+  ros__parameters:
+    # Topic published by the EPS driver
+    plc_topic: "/controllino/sensors"
+ 
+    # Set to true to stream to a Rerun viewer already running on this machine.
+    # Launch the viewer first with:  rerun
+    connect_to_viewer: true
+ 
+    # Leave empty to disable .rrd file saving, or provide an absolute path.
+    # Example: "/tmp/eps_run_001.rrd"
+    rrd_output_path: ""
+ 
+
+
+
+
+
+
+
+
